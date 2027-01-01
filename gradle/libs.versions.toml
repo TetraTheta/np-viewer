@@ -2,7 +2,7 @@
 agp = "9.5.1"
 appcompat = "1.8.0"
 coreKtx = "1.19.1"
-ktlint = "14.2.0"
+ktlint = "15.0.1"
 lifecycleRuntimeKtx = "2.11.1"
 junit = "4.13.2"
 material = "1.14.0"
